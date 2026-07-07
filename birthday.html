@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Happy Birthday Saravana ❤️‍🩹😌</title>
+
+<style>
+body{
+    body{
+    margin:0;
+    overflow:hidden;
+}
+
+
+    margin:0;
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#000,#1a1a40,#000);
+    overflow:hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Text */
+h1{
+    font-size: clamp(2.5rem,7vw,5rem);
+    color: gold;
+    text-shadow: 0 0 10px gold, 0 0 30px orange, 0 0 60px red;
+    position: absolute;
+    left: 42%;
+    top: 20%;
+    width: 55%;
+    text-align: center;
+    z-index: 20;
+}
+
+/* Floating elements */
+.heart,.diamond,.balloon{
+    position:absolute;
+    top:100%;
+    pointer-events:none;
+    user-select:none;
+    animation: floatUp linear infinite;
+}
+
+/* Heart */
+.heart{
+    font-size:30px;
+}
+
+/* Diamond */
+.diamond{
+    font-size:28px;
+}
+
+/* Balloon */
+.balloon{
+    width:40px;
+    height:60px;
+    border-radius:50%;
+}
+
+/* Animation */
+@keyframes floatUp{
+    0%{
+        transform: translateY(0) scale(1);
+        opacity:0;
+    }
+    10%{opacity:1;}
+    100%{
+        transform: translateY(-110vh) rotate(360deg) scale(1.3);
+        opacity:0;
+    }
+}
+#name{
+    position: absolute;
+    left:62%;
+    top: 50%;
+    width:60%;
+    text-align: center;
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow:
+0 0 10px #ff4d4d,
+0 0 20px #ff1a1a,
+0 0 40px #ff0000,
+0 0 60px #b30000;
+    z-index: 20;
+    transform: translateX(-50%);
+}
+
+@keyframes glowText {
+    0%{
+        text-shadow: 0 0 10px gold, 0 0 25px orange;
+    }
+    50%{
+        text-shadow: 0 0 20px gold, 0 0 45px orange, 0 0 70px yellow;
+    }
+    100%{
+        text-shadow: 0 0 10px gold, 0 0 25px orange;
+    }
+}
+
+h1{
+    animation: glowText 2s infinite;
+}
+#photo{
+    position: absolute;
+    left: 0;
+    top: 80px;
+    width: 280px;
+    height: 380px;
+    object-fit: cover;
+    z-index: 10;
+    box-shadow:
+0 0 15px gold,
+0 0 35px orange,
+0 0 60px gold;
+    border: 4px solid gold;
+    border-radius: 20px;
+transition: 0.5s;
+    animation: photoIntro 2s ease,
+           floatingPhoto 4s ease-in-out infinite,
+           photoGlow 2s ease-in-out infinite;
+}
+body{
+    position: relative;
+}
+#musicBox{
+    position:absolute;
+    left:30px;
+    top:520px;
+    width:250px;
+    background:rgba(0,0,0,.75);
+    border:2px solid gold;
+    border-radius:18px;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:white;
+    box-shadow:0 0 20px gold;
+    z-index:9999;
+}
+
+#playBtn{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    border:none;
+    background:gold;
+    color:black;
+    font-size:24px;
+    cursor:pointer;
+    font-weight:bold;
+    animation: pulse 1.5s infinite;
+transition: 0.3s;
+}
+h1{
+    position: absolute;
+left: 60%;
+top: 28%;
+transform: translate(-50%, -50%);
+    z-index: 5;
+    display: inline-block;
+    font-size: clamp(3.2rem, 7vw, 6rem);
+max-width: 700px;
+margin: auto;
+line-height: 1.1;
+    color: gold;
+    text-align: center;
+    text-shadow:
+0 0 8px #FFD700,
+0 0 20px #FFD700,
+0 0 40px #FFA500,
+0 0 70px #FFEA00,
+0 0 100px #FFD700;
+    animation: glowText 2s infinite;
+    background: linear-gradient(90deg, #ffd700, #fff8b0, #ffd700, #ffae00, #ffd700);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+   
+
+
+
+
+@keyframes shine{
+    0% {
+    background-position: -300px;
+}
+
+100% {
+    background-position: 300px;
+}
+}
+@keyframes photoIntro{
+    0%{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+@keyframes floatingPhoto{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+#welcomePopup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    font-weight: bold;
+    color: gold;
+    text-shadow:
+        0 0 10px gold,
+        0 0 25px orange,
+        0 0 50px yellow;
+    z-index: 9999;
+    animation: popupFade 3s forwards;
+}
+
+@keyframes popupFade{
+    0%{
+        opacity:0;
+        transform:translate(-50%,-50%) scale(0.5);
+    }
+    20%{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+    80%{
+        opacity:1;
+    }
+    100%{
+        opacity:0;
+        transform:translate(-50%,-50%) scale(1.2);
+        visibility:hidden;
+    }
+}
+@keyframes confettiFall{
+    0%{
+        transform: translateY(0) rotate(0deg);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+#flash{
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle,#ffe066 0%,transparent 70%);
+    opacity:0;
+    pointer-events:none;
+    z-index:9998;
+    animation:flashEffect 1.5s ease-out;
+}
+
+@keyframes flashEffect{
+    0%{
+        opacity:0;
+        transform:scale(0.5);
+    }
+    30%{
+        opacity:.8;
+        transform:scale(1);
+    }
+    100%{
+        opacity:0;
+        transform:scale(1.8);
+    }
+}
+#bestFriendMsg{
+    position:absolute;
+    top:66%;
+    left:60%;
+    transform:translateX(-50%);
+    width:500px;
+    color: #7DF9FF;
+    text-shadow: 0 0 10px #7DF9FF;
+    font-size: 18px;
+    font-weight: 500;
+    z-index: 999;
+    animation: fadeIn 3s ease 4s forwards;
+opacity: 0;
+text-align: center;
+line-height: 1.7;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateX(-50%) translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(-50%) translateY(0);
+    }
+}
+#endingMessage{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:rgba(0,0,0,.92);
+    color:gold;
+    font-size:3rem;
+    font-weight:bold;
+    text-align:center;
+    text-shadow:0 0 15px gold,0 0 35px orange;
+    opacity:0;
+    visibility:hidden;
+    z-index:99999;
+}
+
+.showEnding{
+    visibility:visible;
+    animation:endingFade 5s forwards;
+}
+
+@keyframes endingFade{
+    0%{
+        opacity:0;
+        transform:scale(.8);
+    }
+    20%{
+        opacity:1;
+        transform:scale(1);
+    }
+    80%{
+        opacity:1;
+    }
+    100%{
+        opacity:0;
+        transform:scale(1.1);
+    }
+}
+#countdown{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:120px;
+    font-weight:bold;
+    color:gold;
+    text-shadow:0 0 20px gold,0 0 50px orange;
+    background:rgba(0,0,0,0.9);
+    z-index:100000;
+}
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+@keyframes photoGlow{
+    0%{
+        box-shadow:
+        0 0 15px gold,
+        0 0 35px orange,
+        0 0 60px gold;
+    }
+    50%{
+        box-shadow:
+        0 0 25px gold,
+        0 0 55px #FFD700,
+        0 0 90px orange;
+    }
+    100%{
+        box-shadow:
+        0 0 15px gold,
+        0 0 35px orange,
+        0 0 60px gold;
+    }
+}
+#bestFriendBadge{
+    position:absolute;
+    left:25px;
+    top:25px;
+    background:linear-gradient(90deg,#FFD700,#FFB300);
+    color:black;
+    font-weight:bold;
+    padding:10px 18px;
+    border-radius:30px;
+    font-size:16px;
+    box-shadow:0 0 15px gold;
+    animation:badgeGlow 2s infinite;
+    z-index:9999;
+}
+
+@keyframes badgeGlow{
+    0%{
+        transform:scale(1);
+        box-shadow:0 0 15px gold;
+    }
+    50%{
+        transform:scale(1.05);
+        box-shadow:0 0 30px gold;
+    }
+    100%{
+        transform:scale(1);
+        box-shadow:0 0 15px gold;
+    }
+}
+#quote{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:rgba(0,0,0,.85);
+    color:white;
+    font-size:2rem;
+    font-weight:bold;
+    text-align:center;
+    opacity:0;
+    visibility:hidden;
+    z-index:99999;
+    text-shadow:0 0 15px gold;
+}
+
+#quote span{
+    color:gold;
+    margin-top:15px;
+}
+
+.showQuote{
+    visibility:visible;
+    animation:quoteFade 5s forwards;
+}
+
+@keyframes quoteFade{
+    0%{
+        opacity:0;
+        transform:scale(.8);
+    }
+    20%{
+        opacity:1;
+        transform:scale(1);
+    }
+    80%{
+        opacity:1;
+    }
+    100%{
+        opacity:0;
+        transform:scale(1.1);
+    }
+}
+</style>
+</head>
+
+<body>
+    <div id="flash"></div>
+    <div id="countdown">3</div>
+<img id="photo" src="photo.jpeg" alt="Birthday Photo">
+<div id="bestFriendBadge">👑 BEST FRIEND ♾️</div>
+<div id="musicBox">
+    <button id="playBtn">▶</button>
+    <span>🎵 Our Song</span>
+
+    <audio id="player" loop>
+        <source src="Eppadi Vandhaayo.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<div id="welcomePopup">
+    🎉 Happy Birthday Saravana ❤️‍🩹
+</div>
+
+<h1> happiest birthday my favorite Person🤌</h1>
+<h2 id="name">Saravana❤️‍🩹🌀</h2>
+
+<p id="bestFriendMsg">
+No matter where life takes us,
+you'll always be my favorite human and my bestestfriend. ❤️‍🩹🫂
+Thank you for every laugh,
+every memory,and every moment we've shared.
+May this year bring you endless happiness,
+good health,success,and everything you've been wishing for.
+Stay with me always🫶Today, tomorrow and foreverbestfriend♾️
+Happy Birthday, Saravana! 🧿💎😌
+</p>
+<div id="quote">
+    Some people become friends...<br>
+    <span>You became family. ❤️‍🩹</span>
+</div>
+<div id="endingMessage">
+    🎉 Once Again...<br>
+    Happy Birthday Saravana ❤️‍🩹🧿💎
+</div>
+
+
+<script>
+const hearts = ["❤‍🩹","❤‍🩹","❤‍🩹"];
+const diamonds = ["💎","🧿","💎","🧿"];
+const balloons = ["❤‍🩹","🧿","💎","🤍"];
+
+// hearts
+setInterval(()=>{
+    let el=document.createElement("div");
+    el.className="heart";
+    el.innerHTML=hearts[Math.floor(Math.random()*hearts.length)];
+    el.style.left=Math.random()*100+"vw";
+    el.style.fontSize=(20+Math.random()*30)+"px";
+    el.style.animationDuration=(4+Math.random()*5)+"s";
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),10000);
+},120);
+
+// diamonds
+setInterval(()=>{
+    let el=document.createElement("div");
+    el.className="diamond";
+    el.innerHTML=diamonds[Math.floor(Math.random()*diamonds.length)];
+    el.style.left=Math.random()*100+"vw";
+    el.style.fontSize=(18+Math.random()*25)+"px";
+    el.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),10000);
+},180);
+
+// balloons
+setInterval(()=>{
+    let el=document.createElement("div");
+    el.className="balloon";
+    el.innerHTML=balloons[Math.floor(Math.random()*balloons.length)];
+    el.style.left=Math.random()*100+"vw";
+    el.style.fontSize=(25+Math.random()*25)+"px";
+    el.style.animationDuration=(6+Math.random()*5)+"s";
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),12000);
+},250);
+// Fireworks
+setInterval(() => {
+    let fire = document.createElement("div");
+
+    fire.innerHTML = "🎆";
+    fire.style.position = "absolute";
+    fire.style.left = Math.random() * 100 + "vw";
+    fire.style.top = Math.random() * 60 + "vh";
+    fire.style.fontSize = (30 + Math.random() * 30) + "px";
+    fire.style.opacity = "1";
+    fire.style.zIndex = "1";
+
+    document.body.appendChild(fire);
+
+    setTimeout(() => {
+        fire.remove();
+    }, 1500);
+
+}, 400);
+// Gold Sparkles
+setInterval(() => {
+    let star = document.createElement("div");
+
+    star.innerHTML = "✨";
+    star.style.position = "absolute";
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.top = Math.random() * 100 + "vh";
+    star.style.fontSize = (8 + Math.random() * 18) + "px";
+    star.style.opacity = Math.random();
+    star.style.zIndex = "1";
+
+    document.body.appendChild(star);
+
+    setTimeout(() => {
+        star.remove();
+    }, 1800);
+
+}, 150);
+// Golden Confetti
+setInterval(() => {
+    let confetti = document.createElement("div");
+
+    confetti.innerHTML = "✨";
+    confetti.style.position = "absolute";
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.top = "-20px";
+    confetti.style.fontSize = (10 + Math.random() * 20) + "px";
+    confetti.style.animation = "confettiFall 5s linear forwards";
+    confetti.style.zIndex = "2";
+
+    document.body.appendChild(confetti);
+
+    setTimeout(() => {
+        confetti.remove();
+    }, 5000);
+
+}, 250);
+setTimeout(() => {
+    document.getElementById("endingMessage").classList.add("showEnding");
+}, 20000);
+const countdown = document.getElementById("countdown");
+let count = 3;
+
+const timer = setInterval(() => {
+    count--;
+
+    if (count > 0) {
+        countdown.innerHTML = count;
+    } else if (count === 0) {
+        countdown.innerHTML = "🎉";
+    } else {
+        clearInterval(timer);
+        countdown.style.display = "none";
+    }
+}, 1000);
+const audio = document.getElementById("player");
+const btn = document.getElementById("playBtn");
+
+btn.onclick = function () {
+    if (audio.paused) {
+        audio.play();
+        btn.innerHTML = "⏸";
+    } else {
+        audio.pause();
+        btn.innerHTML = "▶";
+    }
+};
+setTimeout(() => {
+    document.getElementById("quote").classList.add("showQuote");
+}, 12000);
+</script>
+
+</body>
+</html>
