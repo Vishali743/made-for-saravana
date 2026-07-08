@@ -7,21 +7,13 @@
 
 <style>
 body{
-    body{
     margin:0;
-    overflow:hidden;
-}
-
-
-    margin:0;
-    height:100vh;
-    width:100vw;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background: linear-gradient(135deg,#000,#1a1a40,#000);
-    overflow:hidden;
-    font-family: 'Poppins', sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#000,#1a1a40,#000);
+    font-family:'Poppins',sans-serif;
+    position:relative;
+    overflow-x:hidden;
+    overflow-y:auto;
 }
 
 /* Main Text */
@@ -109,11 +101,12 @@ h1{
     animation: glowText 2s infinite;
 }
 #photo{
-    position: absolute;
-    left: 0;
-    top: 80px;
-    width: 280px;
+    position:absolute;
+    left: 8%;
+    top: 140px;
+    width:min(32vw,280px);
     height: 380px;
+    aspect-ratio: 3/4;
     object-fit: cover;
     z-index: 10;
     box-shadow:
@@ -162,9 +155,10 @@ transition: 0.3s;
 }
 h1{
     position: absolute;
-left: 60%;
-top: 28%;
-transform: translate(-50%, -50%);
+    left:68%;
+    top:23%;
+    width:40%;
+    transform: translate(-50%, -50%);
     z-index: 5;
     display: inline-block;
     font-size: clamp(3.2rem, 7vw, 6rem);
@@ -472,53 +466,101 @@ line-height: 1.7;
         transform:scale(1.1);
     }
 }
-@media (max-width:600px){
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
 
-    h1{
-        left:50%;
-        top:22%;
-        width:90%;
-        font-size:38px;
-    }
+.container {
+    margin-top: 120px;
+}
+
+.glow {
+    color: #ff4da6;
+    font-size: 40px;
+    text-shadow: 0 0 10px #ff4da6;
+}
+
+#text {
+    margin-top: 20px;
+    font-size: 18px;
+    color: lightblue;
+}
+
+.loader {
+    margin: 30px auto;
+    width: 200px;
+    height: 5px;
+    background: #333;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.loader::before {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 100%;
+    background: #00ffcc;
+    animation: load 2s infinite;
+}
+
+@keyframes load {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(200%); }
+}
+@media (max-width:768px){
 
     #photo{
-        left:50%;
-        top:80px;
-        transform:translateX(-50%);
-        width:220px;
-        height:280px;
+        position:relative !important;
+        left:50% !important;
+        top:20px !important;
+        transform:translateX(-50%) !important;
+        width:85% !important;
+        max-width:300px;
+        height:auto !important;
+    }
+
+    h1{
+        position:relative !important;
+        left:auto !important;
+        top:auto !important;
+        width:90% !important;
+        transform:none !important;
+        margin:20px auto;
+        font-size:2.2rem !important;
     }
 
     #name{
-        left:50%;
-        top:55%;
-        width:90%;
-        font-size:30px;
+        position:relative !important;
+        left:auto !important;
+        top:auto !important;
+        width:90% !important;
+        transform:none !important;
+        margin:15px auto;
+        font-size:2rem !important;
     }
 
     #bestFriendMsg{
-        left:50%;
-        top:65%;
-        width:90%;
-        font-size:15px;
+        position:relative !important;
+        left:auto !important;
+        top:auto !important;
+        width:90% !important;
+        transform:none !important;
+        margin:20px auto;
+        font-size:16px;
     }
 
     #musicBox{
-        left:50%;
-        top:auto;
-        bottom:20px;
-        transform:translateX(-50%);
-        width:230px;
-    }
-
-    #bestFriendBadge{
-        left:15px;
-        top:15px;
-        font-size:14px;
-    }
-
-    #countdown{
-        font-size:80px;
+        position:relative !important;
+        left:auto !important;
+        top:auto !important;
+        transform:none !important;
+        width:85%;
+        margin:20px auto;
     }
 }
 </style>
